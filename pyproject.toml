@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "in-pan-validation-claim-audit"
+version = "0.1.0"
+description = "Audit documentation claims against Python source evidence"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+in-pan-validation-claim-audit = "in_pan_validation_claim_audit.audit:main"
